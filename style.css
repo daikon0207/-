@@ -1,0 +1,13 @@
+@-moz-document domain("kirka.io") {
+
+  body {
+    background: url("https://www.10wallpaper.com/wallpaper/1366x768/1302/Winter_Forest_and_Blue_Space-Universe_space_HD_Desktop_Wallpaper_1366x768.jpg") no-repeat center center fixed !important;
+    background-size: cover !important;
+  }
+
+  body::before,
+  body::after {
+    display: none !important;
+  }
+
+}
